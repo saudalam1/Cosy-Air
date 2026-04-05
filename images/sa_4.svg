@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#e0e7ff"/>
+  <rect x="100" y="120" width="600" height="180" rx="30" fill="#c7d2fe" stroke="#818cf8" stroke-width="4"/>
+  <rect x='120' y='140' width='560' height='100' fill='url(#dots_dark)'/><defs><pattern id='dots_dark' width='8' height='8' patternUnits='userSpaceOnUse'><circle cx='1.5' cy='1.5' r='1' fill='#a5b4fc'/></pattern></defs>
+  <rect x="150" y="270" width="500" height="15" rx="5" fill="#111" opacity="0.6"/>
+  <rect x="630" y="160" width="20" height="20" rx="4" fill="#1428a0"/>
+</svg>

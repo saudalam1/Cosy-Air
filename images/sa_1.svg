@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#eff6ff"/>
+  <rect x="100" y="120" width="600" height="180" rx="30" fill="#ffffff" stroke="#bfdbfe" stroke-width="4"/>
+  <rect x='120' y='140' width='560' height='100' fill='url(#dots)'/><defs><pattern id='dots' width='10' height='10' patternUnits='userSpaceOnUse'><circle cx='2' cy='2' r='1' fill='#e2e8f0'/></pattern></defs>
+  <rect x="150" y="270" width="500" height="15" rx="5" fill="#111" opacity="0.6"/>
+  <rect x="630" y="160" width="20" height="20" rx="4" fill="#1428a0"/>
+</svg>

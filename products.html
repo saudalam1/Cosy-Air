@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COSY AIRCONDITIONERS — Products</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">❄</div>
+      <div class="logo-text">
+        <span class="logo-main">COSY</span>
+        <span class="logo-sub">AIRCONDITIONERS</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html"    class="nav-link">Home</a>
+      <a href="products.html" class="nav-link active">Products</a>
+      <a href="compare.html"  class="nav-link">Compare <span class="compare-count" id="navCount"></span></a>
+      <a href="about.html"    class="nav-link">About Us</a>
+      <a href="contact.html"  class="nav-link">Contact Us</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="products.html">Products</a>
+    <a href="compare.html">Compare</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-content">
+    <p class="hero-eyebrow">Browse Our Range</p>
+    <h1>Our Products</h1>
+    <p>Choose from 20 top-rated air conditioners across 5 leading brands</p>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="filter-bar" id="filterBar">
+  <button class="filter-btn" data-brand="all"       onclick="filterBrand('all',this)">All Brands</button>
+  <button class="filter-btn" data-brand="whirlpool" onclick="filterBrand('whirlpool',this)">Whirlpool</button>
+  <button class="filter-btn" data-brand="lg"        onclick="filterBrand('lg',this)">LG</button>
+  <button class="filter-btn" data-brand="samsung"   onclick="filterBrand('samsung',this)">Samsung</button>
+  <button class="filter-btn" data-brand="daikin"    onclick="filterBrand('daikin',this)">Daikin</button>
+  <button class="filter-btn" data-brand="voltas"    onclick="filterBrand('voltas',this)">Voltas</button>
+</div>
+
+<!-- PRODUCTS GRID -->
+<section class="products-grid-section">
+  <div class="products-grid" id="productsGrid">
+
+    <!-- ── WHIRLPOOL ── -->
+    <div class="product-card" data-brand="whirlpool">
+      <div class="product-badge whirlpool">Whirlpool</div>
+      <div class="product-img"><img src="images/wp_1.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Magicool Pro 1.5T</h3>
+        <p class="product-summary">1.5 Ton 3-Star Split AC with 6th Sense intelliComfort Technology. Auto-adjusts temperature based on real-time needs.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>3 Star</span><span>Split</span></div>
+        <div class="product-price">₹34,990</div>
+        <div class="product-actions">
+          <a href="docs/whirlpool-magicool-pro.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Whirlpool Magicool Pro 1.5T','whirlpool','1.5T','3 Star','Split','₹34,990','6th Sense, Auto Restart, Sleep Mode')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="whirlpool">
+      <div class="product-badge whirlpool">Whirlpool</div>
+      <div class="product-img"><img src="images/wp_2.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Magicool Inverter 1T</h3>
+        <p class="product-summary">1 Ton 5-Star Inverter AC. Variable-speed compressor for 40% less energy consumption than conventional ACs.</p>
+        <div class="product-specs"><span>1 Ton</span><span>5 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹31,500</div>
+        <div class="product-actions">
+          <a href="docs/whirlpool-inverter-1t.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Whirlpool Inverter 1T','whirlpool','1T','5 Star','Inverter Split','₹31,500','HEPA Filter, WiFi Ready, Voice Control')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="whirlpool">
+      <div class="product-badge whirlpool">Whirlpool</div>
+      <div class="product-img"><img src="images/wp_3.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Fantasia Window 1.5T</h3>
+        <p class="product-summary">1.5 Ton 2-Star Window AC. Budget-friendly choice with easy installation. Ideal for small offices and shops.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>2 Star</span><span>Window</span></div>
+        <div class="product-price">₹22,999</div>
+        <div class="product-actions">
+          <a href="docs/whirlpool-window.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Whirlpool Fantasia Window 1.5T','whirlpool','1.5T','2 Star','Window','₹22,999','Auto Restart, Sleep Mode, Dust Filter')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="whirlpool">
+      <div class="product-badge whirlpool">Whirlpool</div>
+      <div class="product-img"><img src="images/wp_4.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Supreme Cool 2T</h3>
+        <p class="product-summary">2 Ton 3-Star Split AC for large rooms up to 200 sq ft with powerful cooling and dehumidification mode.</p>
+        <div class="product-specs"><span>2 Ton</span><span>3 Star</span><span>Split</span></div>
+        <div class="product-price">₹44,500</div>
+        <div class="product-actions">
+          <a href="docs/whirlpool-supreme.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Whirlpool Supreme Cool 2T','whirlpool','2T','3 Star','Split','₹44,500','Dehumidifier, Turbo Cool, Anti-Bacterial Filter')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── LG ── -->
+    <div class="product-card" data-brand="lg">
+      <div class="product-badge lg">LG</div>
+      <div class="product-img"><img src="images/lg_1.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Dual Inverter 1.5T</h3>
+        <p class="product-summary">1.5 Ton 5-Star Dual Inverter Split AC. Advanced dual rotary compressor for faster cooling and 70% energy savings.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>5 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹42,990</div>
+        <div class="product-actions">
+          <a href="docs/lg-dual-inverter.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('LG Dual Inverter 1.5T','lg','1.5T','5 Star','Inverter Split','₹42,990','ThinQ WiFi, Ocean Black Fin, Auto Clean')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="lg">
+      <div class="product-badge lg">LG</div>
+      <div class="product-img"><img src="images/lg_2.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>ArtCool Mirror 1T</h3>
+        <p class="product-summary">1 Ton 3-Star mirror-finish Split AC. Sleek mirrored panel, smart diagnosis, and built-in energy monitor.</p>
+        <div class="product-specs"><span>1 Ton</span><span>3 Star</span><span>Split</span></div>
+        <div class="product-price">₹38,500</div>
+        <div class="product-actions">
+          <a href="docs/lg-artcool.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('LG ArtCool Mirror 1T','lg','1T','3 Star','Split','₹38,500','Mirror Finish, Smart Diagnosis, Energy Monitor')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="lg">
+      <div class="product-badge lg">LG</div>
+      <div class="product-img"><img src="images/lg_3.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>LG Window 1.5T</h3>
+        <p class="product-summary">1.5 Ton 2-Star Window AC. Compact and powerful with Ocean Black Fin protection for long-lasting performance.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>2 Star</span><span>Window</span></div>
+        <div class="product-price">₹25,990</div>
+        <div class="product-actions">
+          <a href="docs/lg-window.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('LG Window 1.5T','lg','1.5T','2 Star','Window','₹25,990','Ocean Black Fin, 4-in-1 Convertible, Auto Clean')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="lg">
+      <div class="product-badge lg">LG</div>
+      <div class="product-img"><img src="images/lg_4.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Dual Cool Plus 2T</h3>
+        <p class="product-summary">2 Ton 5-Star Dual Inverter for large rooms. 6-in-1 Convertible capacity with AI Energy saving mode.</p>
+        <div class="product-specs"><span>2 Ton</span><span>5 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹55,990</div>
+        <div class="product-actions">
+          <a href="docs/lg-dual-plus.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('LG Dual Cool Plus 2T','lg','2T','5 Star','Inverter Split','₹55,990','6-in-1 Convertible, AI Energy Saving, ThinQ')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SAMSUNG ── -->
+    <div class="product-card" data-brand="samsung">
+      <div class="product-badge samsung">Samsung</div>
+      <div class="product-img"><img src="images/sa_1.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>WindFree Comfort 1.5T</h3>
+        <p class="product-summary">1.5 Ton 5-Star WindFree Split AC. Disperses air through 23,000 micro-holes — no direct cold airflow for healthier comfort.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>5 Star</span><span>Split</span></div>
+        <div class="product-price">₹51,990</div>
+        <div class="product-actions">
+          <a href="docs/samsung-windfree.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Samsung WindFree Comfort 1.5T','samsung','1.5T','5 Star','Split','₹51,990','WindFree Tech, AI Auto Cooling, SmartThings')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="samsung">
+      <div class="product-badge samsung">Samsung</div>
+      <div class="product-img"><img src="images/sa_2.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>AR5300 1T Inverter</h3>
+        <p class="product-summary">1 Ton 3-Star Inverter Split AC. Digital Inverter Boost technology with 8-pole motor for faster cooling.</p>
+        <div class="product-specs"><span>1 Ton</span><span>3 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹33,990</div>
+        <div class="product-actions">
+          <a href="docs/samsung-ar5300.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Samsung AR5300 1T','samsung','1T','3 Star','Inverter Split','₹33,990','Digital Inverter Boost, Auto Clean, Fast Cooling')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="samsung">
+      <div class="product-badge samsung">Samsung</div>
+      <div class="product-img"><img src="images/sa_3.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Convertible 5-in-1 1.5T</h3>
+        <p class="product-summary">1.5 Ton 3-Star 5-in-1 Convertible. Switch between 5 capacity modes (40%–100%) to match your cooling needs.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>3 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹39,990</div>
+        <div class="product-actions">
+          <a href="docs/samsung-convertible.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Samsung Convertible 5-in-1 1.5T','samsung','1.5T','3 Star','Inverter Split','₹39,990','5-in-1 Convertible, Tri-Care Filter, Auto Restart')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="samsung">
+      <div class="product-badge samsung">Samsung</div>
+      <div class="product-img"><img src="images/sa_4.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>WindFree Elite 2T</h3>
+        <p class="product-summary">2 Ton 5-Star Premium WindFree AC for large rooms with AI-powered humidity control and air purification.</p>
+        <div class="product-specs"><span>2 Ton</span><span>5 Star</span><span>Split</span></div>
+        <div class="product-price">₹68,990</div>
+        <div class="product-actions">
+          <a href="docs/samsung-windfree-elite.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Samsung WindFree Elite 2T','samsung','2T','5 Star','Split','₹68,990','WindFree, Air Purification, SmartThings, Bixby')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── DAIKIN ── -->
+    <div class="product-card" data-brand="daikin">
+      <div class="product-badge daikin">Daikin</div>
+      <div class="product-img"><img src="images/dk_1.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>FTKF50 1.5T Inverter</h3>
+        <p class="product-summary">1.5 Ton 5-Star Inverter Split AC. Advanced PM 2.5 filter captures ultrafine particles for truly clean air.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>5 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹47,990</div>
+        <div class="product-actions">
+          <a href="docs/daikin-ftkf50.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Daikin FTKF50 1.5T','daikin','1.5T','5 Star','Inverter Split','₹47,990','PM2.5 Filter, Coanda Airflow, Econo Mode')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="daikin">
+      <div class="product-badge daikin">Daikin</div>
+      <div class="product-img"><img src="images/dk_2.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>FTKG35 1T Inverter</h3>
+        <p class="product-summary">1 Ton 4-Star Inverter. Coanda Airflow technology directs air along ceiling for uniform temperature distribution.</p>
+        <div class="product-specs"><span>1 Ton</span><span>4 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹36,500</div>
+        <div class="product-actions">
+          <a href="docs/daikin-ftkg35.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Daikin FTKG35 1T','daikin','1T','4 Star','Inverter Split','₹36,500','Coanda Airflow, Auto Restart, Weekly Timer')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="daikin">
+      <div class="product-badge daikin">Daikin</div>
+      <div class="product-img"><img src="images/dk_3.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>FTKP50 1.5T 3-Star</h3>
+        <p class="product-summary">1.5 Ton 3-Star Split AC. Streamer Discharge Technology purifies air by breaking down allergens and odours.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>3 Star</span><span>Split</span></div>
+        <div class="product-price">₹38,990</div>
+        <div class="product-actions">
+          <a href="docs/daikin-ftkp50.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Daikin FTKP50 1.5T','daikin','1.5T','3 Star','Split','₹38,990','Streamer Discharge, Wide Angle Louvre, Sleep Mode')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="daikin">
+      <div class="product-badge daikin">Daikin</div>
+      <div class="product-img"><img src="images/dk_4.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>FTKM71 2T Inverter</h3>
+        <p class="product-summary">2 Ton 5-Star Inverter with eco-friendly R-32 refrigerant, Titanium Apatite filter, and intelligent eye sensor.</p>
+        <div class="product-specs"><span>2 Ton</span><span>5 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹62,990</div>
+        <div class="product-actions">
+          <a href="docs/daikin-ftkm71.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Daikin FTKM71 2T','daikin','2T','5 Star','Inverter Split','₹62,990','R-32 Refrigerant, Titanium Filter, Intelligent Eye')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── VOLTAS ── -->
+    <div class="product-card" data-brand="voltas">
+      <div class="product-badge voltas">Voltas</div>
+      <div class="product-img"><img src="images/vt_1.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Adjustable Inverter 1.5T</h3>
+        <p class="product-summary">1.5 Ton 5-Star Adjustable Inverter. Pakistan's #1 AC brand — made for Pakistann summers with Anti-Freeze Thermostat.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>5 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹40,990</div>
+        <div class="product-actions">
+          <a href="docs/voltas-adj-inverter.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Voltas Adjustable Inverter 1.5T','voltas','1.5T','5 Star','Inverter Split','₹40,990','Anti-Freeze Thermostat, Dust Filter, Auto Restart')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="voltas">
+      <div class="product-badge voltas">Voltas</div>
+      <div class="product-img"><img src="images/vt_2.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>All Star 1T Window</h3>
+        <p class="product-summary">1 Ton 2-Star Window AC. Tough build quality for extreme Pakistann heat with Auto Restart and Dehumidifier mode.</p>
+        <div class="product-specs"><span>1 Ton</span><span>2 Star</span><span>Window</span></div>
+        <div class="product-price">₹18,990</div>
+        <div class="product-actions">
+          <a href="docs/voltas-allstar.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Voltas All Star 1T Window','voltas','1T','2 Star','Window','₹18,990','Auto Restart, Dehumidifier, Sleep Mode')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="voltas">
+      <div class="product-badge voltas">Voltas</div>
+      <div class="product-img"><img src="images/vt_3.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Gold 3S 1.5T Inverter</h3>
+        <p class="product-summary">1.5 Ton 3-Star Inverter. Voltas Gold series with smart self-diagnosis and powerful turbo-cool functionality.</p>
+        <div class="product-specs"><span>1.5 Ton</span><span>3 Star</span><span>Inverter</span></div>
+        <div class="product-price">₹34,500</div>
+        <div class="product-actions">
+          <a href="docs/voltas-gold.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Voltas Gold 3S 1.5T','voltas','1.5T','3 Star','Inverter Split','₹34,500','Self-Diagnosis, Turbo Cool, Auto Humidity')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-brand="voltas">
+      <div class="product-badge voltas">Voltas</div>
+      <div class="product-img"><img src="images/vt_4.svg" alt="AC Image"></div>
+      <div class="product-info">
+        <h3>Vertis Plus 2T</h3>
+        <p class="product-summary">2 Ton 3-Star Cassette AC. Perfect for commercial spaces with powerful 4-way airflow for even cooling.</p>
+        <div class="product-specs"><span>2 Ton</span><span>3 Star</span><span>Cassette</span></div>
+        <div class="product-price">₹52,990</div>
+        <div class="product-actions">
+          <a href="docs/voltas-vertis.docx" download class="btn-doc">📄 Download Specs</a>
+          <button class="btn-compare-add" onclick="addToCompare('Voltas Vertis Plus 2T','voltas','2T','3 Star','Cassette','₹52,990','4-Way Airflow, Auto Clean, Weekly Timer')">+ Compare</button>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /products-grid -->
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo small">
+        <div class="logo-icon">❄</div>
+        <div class="logo-text"><span class="logo-main">COSY</span><span class="logo-sub">AIRCONDITIONERS</span></div>
+      </a>
+      <p>Your trusted partner for premium air conditioning solutions since 2002.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a><a href="products.html">Products</a>
+      <a href="compare.html">Compare</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-links">
+      <h4>Brands</h4>
+      <a href="products.html?brand=whirlpool">Whirlpool</a><a href="products.html?brand=lg">LG</a>
+      <a href="products.html?brand=samsung">Samsung</a><a href="products.html?brand=daikin">Daikin</a>
+      <a href="products.html?brand=voltas">Voltas</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>📍 Shop No. 12, Abdullah Haroon Road,<br/>Saddar, Karachi 74400</p>
+      <p>📞 +92 22 2640 7890</p>
+      <p>✉️ <a href="mailto:shahzadimahek004@gmail.com">shahzadimahek004@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 COSY AIRCONDITIONERS. All rights reserved.</p>
+    <p>Authorised dealer for Whirlpool · LG · Samsung · Daikin · Voltas</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COSY AIRCONDITIONERS — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">❄</div>
+      <div class="logo-text">
+        <span class="logo-main">COSY</span>
+        <span class="logo-sub">AIRCONDITIONERS</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html"    class="nav-link active">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="compare.html"  class="nav-link">Compare <span class="compare-count" id="navCount"></span></a>
+      <a href="about.html"    class="nav-link">About Us</a>
+      <a href="contact.html"  class="nav-link">Contact Us</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="compare.html">Compare</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO SLIDER -->
+  <section class="hero-slider" id="homeSlider">
+    <div class="slider-container" id="sliderContainer">
+      
+      <!-- Slide 1 -->
+      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&h=600&fit=crop');">
+        <div class="slide-overlay"></div>
+        <div class="slide-content-wrap">
+          <div class="hero-content slide-content">
+            <p class="hero-eyebrow">Premium Comfort, Every Season</p>
+            <h1 class="hero-title">Stay Cool.<br/><em>Stay Cosy.</em></h1>
+            <p class="hero-desc">Discover Pakistan's finest range of air conditioners — engineered for efficiency, designed for elegance. Find the perfect AC for your space.</p>
+            <div class="hero-btns">
+              <a href="products.html" class="btn-primary">Explore Products</a>
+              <a href="compare.html"  class="btn-ghost" style="border-color: rgba(255,255,255,0.7); color: white;">Compare ACs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1600&h=600&fit=crop');">
+        <div class="slide-overlay"></div>
+        <div class="slide-content-wrap">
+          <div class="hero-content slide-content">
+            <p class="hero-eyebrow">Top Brands</p>
+            <h1 class="hero-title">World Class<br/><em>Cooling</em></h1>
+            <p class="hero-desc">Authorized dealers for LG, Daikin, Samsung, Whirlpool, and Voltas. Bringing you the best.</p>
+            <div class="hero-btns">
+              <a href="products.html?brand=lg" class="btn-primary">Shop LG</a>
+              <a href="products.html?brand=daikin" class="btn-primary" style="background: rgba(255,255,255,0.2);">Shop Daikin</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&h=600&fit=crop');">
+        <div class="slide-overlay"></div>
+        <div class="slide-content-wrap">
+          <div class="hero-content slide-content">
+            <p class="hero-eyebrow">Expert Service</p>
+            <h1 class="hero-title">Professional<br/><em>Installation</em></h1>
+            <p class="hero-desc">Expert guidance and seamless installation by certified technicians for all commercial and residential spaces.</p>
+            <div class="hero-btns">
+              <a href="contact.html" class="btn-primary">Book Installation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Controls -->
+    <button class="slider-btn prev-btn" onclick="moveSlide(-1)">❮</button>
+    <button class="slider-btn next-btn" onclick="moveSlide(1)">❯</button>
+    
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" onclick="currentSlide(0)"></span>
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-strip">
+    <div class="stat"><span class="stat-num">500+</span><span class="stat-lbl">Products</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">5</span><span class="stat-lbl">Top Brands</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">10K+</span><span class="stat-lbl">Happy Customers</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">24/7</span><span class="stat-lbl">Support</span></div>
+  </section>
+
+  <!-- BRANDS -->
+  <section class="section brands-outer">
+    <div class="section-header">
+      <p class="section-eyebrow">Shop By Brand</p>
+      <h2 class="section-title">Top Brands We Carry</h2>
+    </div>
+    <div class="brands-grid">
+      <a href="products.html?brand=whirlpool" class="brand-card">
+        <div class="brand-logo whirlpool-logo">W</div>
+        <h3>Whirlpool</h3><p>6th Sense Technology</p><span class="brand-tag">4 Models</span>
+      </a>
+      <a href="products.html?brand=lg" class="brand-card">
+        <div class="brand-logo lg-logo">LG</div>
+        <h3>LG</h3><p>Dual Inverter Series</p><span class="brand-tag">4 Models</span>
+      </a>
+      <a href="products.html?brand=samsung" class="brand-card">
+        <div class="brand-logo samsung-logo">S</div>
+        <h3>Samsung</h3><p>WindFree Technology</p><span class="brand-tag">4 Models</span>
+      </a>
+      <a href="products.html?brand=daikin" class="brand-card">
+        <div class="brand-logo daikin-logo">D</div>
+        <h3>Daikin</h3><p>Inverter Excellence</p><span class="brand-tag">4 Models</span>
+      </a>
+      <a href="products.html?brand=voltas" class="brand-card">
+        <div class="brand-logo voltas-logo">V</div>
+        <h3>Voltas</h3><p>Made for Pakistan</p><span class="brand-tag">4 Models</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- AC TYPES -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-eyebrow">What We Offer</p>
+      <h2 class="section-title">Types of Air Conditioners</h2>
+    </div>
+    <div class="types-grid">
+      <div class="type-card"><div class="type-icon">🏠</div><h3>Split AC</h3><p>Ideal for single rooms. Quiet, efficient, and aesthetically pleasing with indoor and outdoor units.</p></div>
+      <div class="type-card"><div class="type-icon">🪟</div><h3>Window AC</h3><p>Budget-friendly all-in-one solution for a standard window frame. Easy installation for small to medium rooms.</p></div>
+      <div class="type-card"><div class="type-icon">🏢</div><h3>Cassette AC</h3><p>Ceiling-mounted for even airflow in all directions. Perfect for commercial spaces and large open-plan areas.</p></div>
+      <div class="type-card"><div class="type-icon">🌬️</div><h3>Tower AC</h3><p>Floor-standing units providing powerful cooling for large halls, lobbies, and open spaces.</p></div>
+      <div class="type-card"><div class="type-icon">⚡</div><h3>Inverter AC</h3><p>Variable-speed compressors that maintain temperature precisely — saving up to 50% on electricity bills.</p></div>
+      <div class="type-card"><div class="type-icon">🌿</div><h3>Portable AC</h3><p>No installation needed. Move it room to room — perfect for renters or temporary spaces.</p></div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-section">
+    <div class="why-content">
+      <div class="section-header left-align">
+        <p class="section-eyebrow">Why Cosy?</p>
+        <h2 class="section-title">Comfort You Can<br/>Count On</h2>
+      </div>
+      <ul class="why-list">
+        <li><span class="check">✔</span> Expert guidance on choosing the right AC for your space</li>
+        <li><span class="check">✔</span> Authorised dealer for all major brands</li>
+        <li><span class="check">✔</span> Professional installation by certified technicians</li>
+        <li><span class="check">✔</span> Annual Maintenance Contracts (AMC) available</li>
+        <li><span class="check">✔</span> EMI options available on all products</li>
+        <li><span class="check">✔</span> 24/7 emergency repair support</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">Get In Touch</a>
+    </div>
+    <div class="why-visual">
+      <div class="why-card">
+        <div class="star-row">★★★★★</div>
+        <p class="review-text">"Best AC shop in the city. Got my Daikin inverter AC installed within 24 hours of purchase. Excellent service!"</p>
+        <div class="reviewer">— Rajesh M., Karachi</div>
+      </div>
+      <div class="why-card offset">
+        <div class="star-row">★★★★★</div>
+        <p class="review-text">"Very knowledgeable staff. Helped me compare 5 models and recommended the perfect one for my budget."</p>
+        <div class="reviewer">— Priya S., Pune</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo small">
+        <div class="logo-icon">❄</div>
+        <div class="logo-text"><span class="logo-main">COSY</span><span class="logo-sub">AIRCONDITIONERS</span></div>
+      </a>
+      <p>Your trusted partner for premium air conditioning solutions since 2002.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a><a href="products.html">Products</a>
+      <a href="compare.html">Compare</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-links">
+      <h4>Brands</h4>
+      <a href="products.html?brand=whirlpool">Whirlpool</a><a href="products.html?brand=lg">LG</a>
+      <a href="products.html?brand=samsung">Samsung</a><a href="products.html?brand=daikin">Daikin</a>
+      <a href="products.html?brand=voltas">Voltas</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>📍 Shop No. 12, Abdullah Haroon Road,<br/>Saddar, Karachi 74400</p>
+      <p>📞 +92 22 2640 7890</p>
+      <p>✉️ <a href="mailto:shahzadimahek004@gmail.com">shahzadimahek004@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 COSY AIRCONDITIONERS. All rights reserved.</p>
+    <p>Authorised dealer for Whirlpool · LG · Samsung · Daikin · Voltas</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
+
+

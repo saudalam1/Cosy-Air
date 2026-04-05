@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COSY AIRCONDITIONERS — Compare</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">❄</div>
+      <div class="logo-text">
+        <span class="logo-main">COSY</span>
+        <span class="logo-sub">AIRCONDITIONERS</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html"    class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="compare.html"  class="nav-link active">Compare <span class="compare-count" id="navCount"></span></a>
+      <a href="about.html"    class="nav-link">About Us</a>
+      <a href="contact.html"  class="nav-link">Contact Us</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="products.html">Products</a>
+    <a href="compare.html">Compare</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-content">
+    <p class="hero-eyebrow">Side-by-Side</p>
+    <h1>Compare Products</h1>
+    <p>Add up to 4 products from the Products page and compare features side by side</p>
+  </div>
+</section>
+
+<!-- COMPARE CONTENT -->
+<section class="compare-section">
+
+  <!-- EMPTY STATE -->
+  <div class="empty-state" id="emptyState">
+    <div class="empty-icon">⚖️</div>
+    <h3>No products added yet</h3>
+    <p>Go to <strong>Products</strong> and click <strong>+ Compare</strong> on any AC to add it here.</p>
+    <a href="products.html" class="btn-primary">Browse Products</a>
+  </div>
+
+  <!-- COMPARE TABLE -->
+  <div id="compareWrap" style="display:none">
+    <div class="compare-controls">
+      <p class="compare-hint">Showing <span id="compareCountText">0</span> product(s) — max 4</p>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a href="products.html" class="btn-ghost small">+ Add More</a>
+        <button class="btn-clear" onclick="clearAll()">✕ Clear All</button>
+      </div>
+    </div>
+
+    <!-- ROW LABELS + DATA COLUMNS -->
+    <div class="compare-table-scroll">
+      <table class="compare-table" id="compareTable">
+        <thead>
+          <tr id="compareHeadRow"></tr>
+        </thead>
+        <tbody id="compareBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo small">
+        <div class="logo-icon">❄</div>
+        <div class="logo-text"><span class="logo-main">COSY</span><span class="logo-sub">AIRCONDITIONERS</span></div>
+      </a>
+      <p>Your trusted partner for premium air conditioning solutions since 2002.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a><a href="products.html">Products</a>
+      <a href="compare.html">Compare</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-links">
+      <h4>Brands</h4>
+      <a href="products.html?brand=whirlpool">Whirlpool</a><a href="products.html?brand=lg">LG</a>
+      <a href="products.html?brand=samsung">Samsung</a><a href="products.html?brand=daikin">Daikin</a>
+      <a href="products.html?brand=voltas">Voltas</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>📍 Shop No. 12, Abdullah Haroon Road,<br/>Saddar, Karachi 74400</p>
+      <p>📞 +92 22 2640 7890</p>
+      <p>✉️ <a href="mailto:shahzadimahek004@gmail.com">shahzadimahek004@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 COSY AIRCONDITIONERS. All rights reserved.</p>
+    <p>Authorised dealer for Whirlpool · LG · Samsung · Daikin · Voltas</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
